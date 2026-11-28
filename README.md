@@ -20,7 +20,7 @@
 
 ## About Me
 
-- **Intern at Bosch**, from January 2027
+- **At Bosch**, from January 2027
 - **Software engineer who builds AI-powered products**, from idea to a working, deployed system
 - **Final-year B.Tech (AI/ML)** student at Amrita Vishwa Vidyapeetham, batch of 2027
 - **AI Intern** at Versatile Commerce LLP (May – Jul 2026), building AI automation systems
